@@ -1,0 +1,43 @@
+:root {
+  --burgundy: #64182f;
+  --dark: #421021;
+  --cream: #fff1df;
+  --pink: #f6b8c8;
+  --peach: #ffd1ae;
+  --yellow: #ffe49a;
+  --white: #fffaf5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--burgundy);
+  color: var(--cream);
+  font-family: Tahoma, Arial, sans-serif;
+  direction: rtl;
+}
+
+button, input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.card {
+  background: var(--cream);
+  color: var(--burgundy);
+  border-radius: 24px;
+  padding: 24px;
+}
+
+@media (max-width: 600px) {
+  .card {
+    padding: 16px;
+  }
+}
