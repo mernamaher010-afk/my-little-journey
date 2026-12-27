@@ -1,0 +1,56 @@
+/* لعبة رحلة نزول الوزن */
+
+.game {
+  background: #fff8ee;
+  border: 2px solid #742c45;
+  border-radius: 25px;
+  padding: 20px;
+  margin: 15px 0;
+  text-align: center;
+  overflow: hidden;
+}
+
+.game-track {
+  position: relative;
+  min-height: 220px;
+  padding: 30px 10px;
+  border-radius: 20px;
+  background: linear-gradient(#fbe4e8, #fff8ee);
+  overflow: hidden;
+}
+
+.game-path {
+  height: 12px;
+  margin: 60px 15px 20px;
+  border-radius: 20px;
+  background: #e5c5ca;
+}
+
+.game-progress {
+  height: 100%;
+  border-radius: 20px;
+  background: #742c45;
+  transition: width 0.8s ease;
+}
+
+.game-character {
+  font-size: 45px;
+  transition: transform 0.8s ease;
+}
+
+.game-reward {
+  font-size: 30px;
+  margin: 10px;
+  animation: float 2s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .game-reward {
+    animation: none;
+  }
+}
