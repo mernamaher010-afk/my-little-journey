@@ -1,0 +1,7 @@
+.room{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:24px}
+.app-icon{background:none;border:0;color:var(--cream);font:700 1rem Lemonada,Tajawal;cursor:pointer;display:flex;flex-direction:column;align-items:center;transition:transform .2s}
+.app-icon svg{width:132px;height:132px;filter:drop-shadow(0 8px 4px #2a081588);animation:bob 4s ease-in-out infinite}
+.app-icon:nth-child(even) svg{animation-delay:-2s}
+.app-icon:hover{transform:scale(1.08) rotate(-4deg)}
+.app-icon:active{transform:scale(.93)}
+@keyframes bob{50%{transform:translateY(-7px)}}
