@@ -1,8 +1,0 @@
-@media (max-width:760px){
- h1{font-size:1.4rem}
- .room{grid-template-columns:repeat(2,1fr);gap:12px}
- .app-icon svg{width:96px;height:96px}
- .paper{padding:16px}
- .grid-form{grid-template-columns:1fr 1fr}
-}
-@media (max-width:420px){.grid-form{grid-template-columns:1fr}.days-grid{grid-template-columns:repeat(5,1fr)}}
