@@ -1,0 +1,4 @@
+window.APP_CONFIG = {
+  url: 'PASTE_PROJECT_URL',
+  key: 'PASTE_PUBLISHABLE_KEY'
+};
