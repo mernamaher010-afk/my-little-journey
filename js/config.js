@@ -1,4 +1,4 @@
 window.APP_CONFIG = {
   url: 'https://nwfedrabwyopqspmgdeu.supabase.co',
-  key: 'PASTE_PUBLISHABLE_KEY'
+  key: 'sb_publishable_Pb-Cu_KpowxECgT9jaFimw_ANitDPmI'
 };
