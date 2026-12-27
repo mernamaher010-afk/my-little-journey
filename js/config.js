@@ -1,4 +1,4 @@
 window.APP_CONFIG = {
-  url: 'PASTE_PROJECT_URL',
+  url: 'https://nwfedrabwyopqspmgdeu.supabase.co',
   key: 'PASTE_PUBLISHABLE_KEY'
 };
